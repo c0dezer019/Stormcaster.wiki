@@ -1,1 +1,3 @@
-Welcome to Stormcaster, the next generation in weather prediction. The goal of Stormcaster is to provide navigational weather data to travelers.
+Welcome to Stormcaster, the next generation in weather prediction. The goal of Stormcaster is to provide navigational weather data to travelers in a way that has yet to be done. The heart of Stormcaster is four parts. First is weather data, the second is a yet-to-be-created prediction model, the third part is navigation, and the fourth part is a robust alert system.
+
+Stormcaster is built with React, Redux, GraphQL, and utilizes the OpenWeatherMap API with OSM (OpenStreetMap) being the planned navigation API however, depending on needs, this could change to Google Maps.
